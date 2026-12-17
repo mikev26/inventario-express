@@ -1,7 +1,0 @@
-FROM python:3.12-slim
-WORKDIR /app
-ENV PYTHONDONTWRITEBYTECODE=1
-ENV PYTHONUNBUFFERED=1
-COPY src ./src
-EXPOSE 5000
-CMD ["python", "-m", "src.app"]
